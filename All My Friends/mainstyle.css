@@ -1,0 +1,28 @@
+body{
+    background-image: url(Background.png);
+    background-size:contain;
+    text-align: left;
+    margin-left: 0.7in;
+    margin-right: 0.7in;
+    margin-top: 0.5in;
+}
+
+h1{
+    color: rgb(92, 6, 82);
+    font-family: 'brush script MT';
+}
+
+p{
+    fill: rgba(212, 70, 181, 0.612);
+    background-color: rgba(208, 84, 148, 0.85);
+    border-color: rgb(92, 6, 82);
+    border-style: ridge;
+    border-radius: 10px;
+    border-width: 7px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: rgb(92, 6, 82);
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
